@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T07:54:45.585158+00:00",
-  "total_events": 106,
+  "generated_at": "2026-11-30T21:11:41.432827+00:00",
+  "total_events": 107,
   "high_impact": 10,
-  "medium_impact": 14,
+  "medium_impact": 15,
   "source": "faireconomy.media",
   "mirror_by": "github-actions/qep-calendar-mirror"
 }
