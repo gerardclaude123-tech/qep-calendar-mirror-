@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-07T17:43:04.513498+00:00",
-  "report_date": "2026-12-01",
+  "updated_at": "2026-12-12T10:53:44.301284+00:00",
+  "report_date": "2026-12-08",
   "source": "CFTC Public API (gpe5-46if) + USD derived",
   "mirror_by": "github-actions/qep-calendar-mirror",
   "currencies": {
-    "AUD": 0.0846,
-    "NZD": -0.378,
-    "EUR": -0.1999,
-    "JPY": -0.1302,
-    "GBP": 0.1704,
-    "CHF": -0.3765,
-    "CAD": -0.482,
-    "USD": 0.1874
+    "CAD": -0.4444,
+    "CHF": -0.4077,
+    "GBP": 0.063,
+    "JPY": -0.0034,
+    "EUR": -0.2767,
+    "NZD": -0.467,
+    "AUD": 0.0896,
+    "USD": 0.2067
   },
   "count": 8
 }

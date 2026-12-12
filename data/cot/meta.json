@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T17:43:05.182381+00:00",
+  "generated_at": "2026-12-12T10:53:50.216031+00:00",
   "forex_currencies_count": 8,
-  "forex_report_date": "2026-12-01",
+  "forex_report_date": "2026-12-08",
   "commodities_count": 4,
-  "commodities_report_date": "2026-12-01",
+  "commodities_report_date": "2026-12-08",
   "source": "CFTC Public API (Socrata)",
   "mirror_by": "github-actions/qep-calendar-mirror",
   "next_refresh": "Friday 21:00 UTC"
