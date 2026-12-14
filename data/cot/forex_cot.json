@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:25:02.288971+00:00",
+  "updated_at": "2026-12-14T23:42:46.298879+00:00",
   "report_date": "2026-12-08",
   "source": "CFTC Public API (gpe5-46if) + USD derived",
   "mirror_by": "github-actions/qep-calendar-mirror",
