@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-12-14T23:42:47.059526+00:00",
-  "report_date": "2026-12-08",
+  "updated_at": "2026-12-19T00:09:24.718356+00:00",
+  "report_date": "2026-12-16",
   "source": "CFTC Public API (72hh-3qpy)",
   "mirror_by": "github-actions/qep-calendar-mirror",
   "instruments": {
-    "XAU": {
-      "net": -82412,
-      "mm_net": 98851,
-      "mm_long": 124338,
-      "mm_short": 25487,
-      "producer_net": 521,
-      "swap_net": -181784,
-      "oi": 352525,
-      "week": "2026-12-08"
-    },
-    "COPPER": {
-      "net": 12465,
-      "mm_net": 23426,
-      "mm_long": 45895,
-      "mm_short": 22469,
-      "producer_net": -21653,
-      "swap_net": 10692,
-      "oi": 288583,
-      "week": "2026-12-08"
-    },
     "WTI": {
-      "net": 16640,
-      "mm_net": -7105,
-      "mm_long": 12509,
-      "mm_short": 19614,
-      "producer_net": 121324,
-      "swap_net": -97579,
-      "oi": 720091,
-      "week": "2026-12-08"
+      "net": 5427,
+      "mm_net": -6216,
+      "mm_long": 12391,
+      "mm_short": 18607,
+      "producer_net": 110914,
+      "swap_net": -99271,
+      "oi": 698727,
+      "week": "2026-12-16"
     },
     "XAG": {
-      "net": -28667,
-      "mm_net": -3400,
-      "mm_long": 15667,
-      "mm_short": 19067,
-      "producer_net": -10722,
-      "swap_net": -14545,
-      "oi": 114547,
-      "week": "2026-12-08"
+      "net": -27209,
+      "mm_net": -3259,
+      "mm_long": 14990,
+      "mm_short": 18249,
+      "producer_net": -10498,
+      "swap_net": -13452,
+      "oi": 112728,
+      "week": "2026-12-16"
+    },
+    "COPPER": {
+      "net": 9461,
+      "mm_net": 21889,
+      "mm_long": 48498,
+      "mm_short": 26609,
+      "producer_net": -17618,
+      "swap_net": 5190,
+      "oi": 297642,
+      "week": "2026-12-16"
+    },
+    "XAU": {
+      "net": -83465,
+      "mm_net": 106910,
+      "mm_long": 131231,
+      "mm_short": 24321,
+      "producer_net": -152,
+      "swap_net": -190223,
+      "oi": 365321,
+      "week": "2026-12-16"
     }
   },
   "count": 4
