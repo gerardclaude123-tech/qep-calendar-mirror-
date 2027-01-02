@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-12-28T14:57:53.493473+00:00",
-  "report_date": "2026-12-21",
+  "updated_at": "2027-01-02T01:50:29.400275+00:00",
+  "report_date": "2026-12-28",
   "source": "CFTC Public API (72hh-3qpy)",
   "mirror_by": "github-actions/qep-calendar-mirror",
   "instruments": {
-    "XAU": {
-      "net": -86546,
-      "mm_net": 105651,
-      "mm_long": 129294,
-      "mm_short": 23643,
-      "producer_net": -851,
-      "swap_net": -191346,
-      "oi": 370718,
-      "week": "2026-12-21"
-    },
-    "COPPER": {
-      "net": 10785,
-      "mm_net": 24131,
-      "mm_long": 49270,
-      "mm_short": 25139,
-      "producer_net": -17485,
-      "swap_net": 4139,
-      "oi": 296535,
-      "week": "2026-12-21"
+    "WTI": {
+      "net": 16157,
+      "mm_net": -3843,
+      "mm_long": 13676,
+      "mm_short": 17519,
+      "producer_net": 113398,
+      "swap_net": -93398,
+      "oi": 679269,
+      "week": "2026-12-28"
     },
     "XAG": {
-      "net": -26345,
-      "mm_net": -3097,
-      "mm_long": 14805,
-      "mm_short": 17902,
-      "producer_net": -10284,
-      "swap_net": -12964,
-      "oi": 113162,
-      "week": "2026-12-21"
+      "net": -27167,
+      "mm_net": -3827,
+      "mm_long": 15471,
+      "mm_short": 19298,
+      "producer_net": -9989,
+      "swap_net": -13351,
+      "oi": 115999,
+      "week": "2026-12-28"
     },
-    "WTI": {
-      "net": 10740,
-      "mm_net": -4206,
-      "mm_long": 13676,
-      "mm_short": 17882,
-      "producer_net": 109675,
-      "swap_net": -94729,
-      "oi": 677549,
-      "week": "2026-12-21"
+    "COPPER": {
+      "net": 11419,
+      "mm_net": 29568,
+      "mm_long": 53260,
+      "mm_short": 23692,
+      "producer_net": -22154,
+      "swap_net": 4005,
+      "oi": 301636,
+      "week": "2026-12-28"
+    },
+    "XAU": {
+      "net": -85512,
+      "mm_net": 104473,
+      "mm_long": 127759,
+      "mm_short": 23286,
+      "producer_net": 905,
+      "swap_net": -190890,
+      "oi": 370175,
+      "week": "2026-12-28"
     }
   },
   "count": 4
